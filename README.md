@@ -1,6 +1,6 @@
-# Polish Scrabble Challenge (PSC)
+# Polish Structural Challenge (PSC)
 
-A diagnostic research project investigating character-level reasoning, morphological generalization, lexical competence and combinatorial reasoning in large language models using Polish Scrabble.
+A diagnostic research project investigating character-level reasoning, morphological generalization, lexical competence and combinatorial reasoning in large language models using tasks inspired by the mechanics of Polish-language SCRABBLE® and other crossword-style word games.
 
 **Status: exploratory prototype (pre-release).** The current implementation checks tile feasibility only. A complete game engine, benchmark dataset and empirical results are planned.
 
@@ -43,4 +43,4 @@ The planned deterministic referee will validate model moves independently. The p
 
 ## Citation and licensing
 
-See [CITATION.cff](CITATION.cff) for citation metadata. Original repository software and accompanying documentation are licensed under [MIT](LICENSE). Third-party lexicons, trademarks and external materials are excluded from this grant; their respective terms apply. No third-party lexicon is distributed by the current prototype. This is an independent research project, not affiliated with or endorsed by Scrabble rights holders or the Polish Scrabble Federation.
+See [CITATION.cff](CITATION.cff) for citation metadata. Original repository software and accompanying documentation are licensed under [MIT](LICENSE). Third-party lexicons, trademarks and external materials are excluded from this grant; their respective terms apply. No third-party lexicon is distributed by the current prototype. SCRABBLE® is referenced solely to identify the game inspiring the research. The trademark belongs to its respective owners. This independent research project is not affiliated with, sponsored by, or endorsed by the trademark holders or the Polish Scrabble Federation.
